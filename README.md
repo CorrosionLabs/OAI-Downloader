@@ -21,14 +21,9 @@ Built by **Corrosion Labs**.
 - English, Spanish and French interface
 - Configurable external storage location
 
-## Tutorial
+## User manual
 
-<p align="center">
-  <a href="https://youtu.be/PLQ9iah44tk">
-    <img src="web/static/img/tutorial.jpg" alt="OAI-Downloader tutorial" width="800">
-  </a>
-</p>
-
+[OAI-Downloader documentation](https://corrosionlabs.github.io/documentation/OAI-downloader/)
 
 ## Platform status
 
@@ -37,6 +32,8 @@ Built by **Corrosion Labs**.
 Tested and supported.
 
 A packaged Windows version will be available from the **GitHub Releases** section.
+
+**Microsoft Edge WebView2 Runtime:** The Windows desktop interface requires WebView2 to be installed and up to date. If the application window does not open or reports a WebView2 error, install or update the runtime using the [official Microsoft download page](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download).
 
 ### Linux / macOS
 
@@ -83,12 +80,6 @@ By default, data is stored in:
 ```
 
 The storage location can also be changed from the application interface.
-
-## Tutorial
-
-A video tutorial is available on YouTube:
-
-https://youtu.be/PLQ9iah44tk
 
 ## Repository
 
