@@ -29,7 +29,7 @@ Built by **Corrosion Labs**.
 
 ### Windows
 
-Tested and supported.
+Windows is the current reference platform. Testing of the packaged version is ongoing.
 
 A packaged Windows version will be available from the **GitHub Releases** section.
 
@@ -61,23 +61,31 @@ Install dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Start the application:
+### Recommended: launcher
+
+Start OAI-Downloader using the launcher:
+
+```bash
+python launcher.py
+```
+
+On the first run, the launcher asks you to select a data and backup folder and saves that choice for later runs. On subsequent runs, it uses the saved configuration to start the application.
+
+**Always use the launcher for normal use.**
+
+### Direct start (advanced)
+
+You can also start the local interface directly:
 
 ```bash
 python run_web.py
 ```
 
-The application will launch its local interface automatically.
+This bypasses the launcher and its initial setup. Use it only when the application has already been configured or when you are working directly with the web interface.
 
 ## Storage
 
-OAI-Downloader keeps downloaded data outside the application directory.
-
-By default, data is stored in:
-
-```text
-~/OAI-Downloader
-```
+OAI-Downloader stores downloaded data in the folder you select on the first run through the launcher. The selected location is remembered for subsequent runs.
 
 The storage location can also be changed from the application interface.
 
@@ -87,9 +95,9 @@ https://github.com/CorrosionLabs/OAI-Downloader
 
 ## Security
 
-Authentication data is stored locally.
+OAI-Downloader does not save authentication passwords or session cookies to disk. Session credentials are kept in memory while the application runs, so you must authenticate again each time you start it.
 
-Do not publish or share cookie files, session credentials or files from `.secrets`.
+Never publish or share session credentials, cookie values or private files from `.secrets`.
 
 ## Development status
 
